@@ -1,0 +1,35 @@
+ body{
+        background-color: black;
+        font-family: Arial;
+    }
+    .js-result-p{
+        color: white;
+        margin-top: 15px;
+        margin-bottom: 5px;
+        font-size: 45px;
+
+    }
+    .num-btn{
+        background-color: rgb(51, 51, 51);
+        color: white;
+        height: 60px;
+        width: 60px;
+        font-size: 22px;
+        border: none;
+        border-radius: 60px;
+       
+        margin-right: 5px;
+    }
+    .op-btn{
+        background-color:orange;
+        color: white;
+        font-weight: bold;
+        font-size: 20px;
+        border: none;
+        border-radius: 65px;
+        padding: 12px 20px;
+        margin: 1px;
+    }
+    .clear-btn{
+        font-size: 17px;
+    }
